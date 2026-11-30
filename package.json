@@ -1,6 +1,6 @@
 {
 	"name": "@janvitos/pi-usage",
-	"version": "0.53.2",
+	"version": "0.54.0",
 	"description": "Pi extension that shows current-account usage for Claude, Codex, GitHub Copilot, OpenRouter, and OpenCode Zen.",
 	"type": "module",
 	"license": "MIT",

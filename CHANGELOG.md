@@ -1,5 +1,15 @@
 # @janvitos/pi-usage
 
+## 0.54.0
+
+### Minor Changes
+
+- Publish usage through Pi's native extension-status API (`ctx.ui.setStatus("usage", …)`) instead of replacing the footer. Pi's built-in footer or a compatible custom footer such as `pi-footer` now controls where usage appears; the status is cleared when switching to an unsupported provider.
+
+### Patch Changes
+
+- Group credit balances and Copilot quota counts (including additional usage) with locale-appropriate thousands and decimal separators in the statusline and detailed reports. Dollar formatting is unchanged.
+
 ## 0.53.2
 
 ### Patch Changes
